@@ -1,0 +1,139 @@
+/* 
+  Armando Medrano-Fujarte
+  Professor Pfiel
+  CIS 4004
+  27 September 2025
+*/
+
+body { /* changes font of my name */
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* centers it */
+  background-color: #eae8e2; /* background color I chose  */
+  padding: 10px 40px;
+  border-top: 3px solid grey; /* solid grey color on the line on top */
+  border-bottom: 2px solid darkolivegreen; /* border line is dark olive green */
+}
+
+.education {
+  background-color: #eae8e2; /* background color I chose */
+  padding: 20px 40px;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box; /* padding doesn’t shrink width */
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 40px; 
+  background-color: darkgreen; /* dark green box */
+  color: white; /* makes all text inside white by default */
+}
+
+.contact_grid { /* how the grid looks like */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* the grid w/ columns */
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none; /
+}
+
+.contact_card { /* the image of the contacts */
+  background-color: #eae8e2; /* the color I chose */
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+}
+
+.icon {
+  width: 70px;
+  margin-bottom: 10px;
+}
+
+.contact_card a { /* the color of the name is dark green */
+  text-decoration: none;
+  color: darkgreen;
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+
+h1 {
+  font-size: 1.5em;
+  font-weight: bold;
+  font-style: italic;
+  color: darkgreen; /* reddish-brown #b36b5e */
+  margin: 0;
+}
+
+h2 { /* contact me part */
+  font-size: 2.8em;
+  font-weight: bold;
+  color: black; 
+  text-align: center;
+  margin: 0;
+}
+
+h3 { /* the decoration of the letters underneath the contact image */
+  font-size: 1.2em;
+  font-weight: bold;
+  color: darkgreen; 
+  margin: 0;
+}
+
+ul{ /* styling of the ul */
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+li a { /* changes color of the home, about, etc*/
+  text-decoration: none;
+  color: rgb(84, 82, 82); 
+  font-weight: normal;
+}
+
+li a:hover { /* when you hover they're green */
+  color: darkgreen;
+}
+
+.active {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .contact_grid {
+    grid-template-columns: 1fr; /* stack contact cards in one column */
+    gap: 15px;
+  }
+
+  .content {
+    padding: 20px;
+  }
+}

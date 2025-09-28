@@ -1,0 +1,149 @@
+/* 
+  Armando Medrano-Fujarte
+  Professor Pfiel
+  CIS 4004
+  27 September 2025
+*/
+
+body { /* changes font of my name */
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* centers it */
+  background-color: #eae8e2; /* background color I chose  */
+  padding: 10px 40px;
+  border-top: 3px solid grey; /* solid grey color on the line on top */
+  border-bottom: 2px solid darkolivegreen; /* border line is dark olive green */
+  
+}
+
+.education { /* education border part */
+  background-color: #eae8e2; /* background color I chose */
+  padding: 20px 40px;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box; /* padding doesn’t shrink width */
+}
+
+.about {
+  font-size: 2em;       /* makes it bigger (you can try px too, like 32px) */
+  text-align: center;   /* centers text horizontally */
+  font-weight: bold;    /* optional: makes it bold */
+  margin: 20px 0; 
+
+}
+
+.section { /* section of the about me paragraphs */
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.education_part, .work, .skill_sec { /* education, work, and skills uses the same format */
+  background-color: rgb(191, 187, 187); /* gray color I chose */
+  padding: 20px 40px;
+  width: 95%;
+  margin: 20px auto;
+  box-sizing: border-box; /* doesn’t shrink width */
+}
+
+h1 { /* adjust the look of my name */
+  font-size: 1.5em;
+  font-weight: bold;
+  font-style: italic;
+  color: darkgreen; /* dark green color */
+  margin: 0;
+}
+
+h2 { /* about me, education, work, and skills format */
+  font-size: 2.2em;
+  font-weight: bold;
+  color: black;       /* makes it visible against white background */
+  text-align: center; /* centers the heading */
+  margin: 20px 0;    
+}
+
+h3 { /* school and year */
+  display: flex;
+  justify-content: space-between; /* pushes school left, year right */
+  align-items: center;
+  font-size: 1.0em;
+  color: black;
+  margin-bottom: 1px;
+}
+
+.skills { /* skills part */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* template of the grid */
+  gap: 20px; /* space between the columns */
+  max-width: 1000px;
+  margin: 20px auto; /* centers the section */
+  padding: 20px;
+}
+
+.skill { /* skills style */
+  background-color: #f5f5f5;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.skill h4 {
+  margin-bottom: 10px;
+  color: darkgreen;
+}
+
+ul{ /* styling of the ul */
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+li a { /* changes color of the home, about, etc*/
+  text-decoration: none;
+  color: rgb(84, 82, 82); 
+  font-weight: normal;
+}
+
+li a:hover { /* when you hover they're green */
+  color: darkgreen;
+}
+
+.active {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .skills {
+    grid-template-columns: 1fr; /* stack skills in one column */
+    padding: 10px;
+  }
+
+  .section {
+    padding: 0 15px;
+  }
+}
+
+

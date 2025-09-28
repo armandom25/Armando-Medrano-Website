@@ -1,0 +1,139 @@
+/* 
+  Armando Medrano-Fujarte
+  Professor Pfiel
+  CIS 4004
+  27 September 2025
+*/
+
+body { /* changes font of my name */
+  margin: 0;
+  font-family: Georgia, serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* centers it */
+  background-color: #eae8e2; /* background color I chose  */
+  padding: 10px 40px;
+  border-top: 3px solid grey; /* solid grey color on the line on top */
+  border-bottom: 2px solid darkolivegreen; /* border line is dark olive green */
+}
+
+.education {
+  background-color: #eae8e2; /* background color I chose */
+  padding: 20px 40px;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box; /* padding doesn’t shrink width */
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px; 
+  background-color: darkgreen; /* dark green box */
+  color: white; /* makes all text inside white by default */
+}
+
+.project_image { /* for the project images */
+  display: flex;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.project_image figure {
+  flex: 1;
+}
+
+.skills { /* for the skills of the projects */
+  flex: 1;
+  background-color: rgb(191, 187, 187);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+h1 { /* adjust the look of my name */
+  font-size: 1.5em;
+  font-weight: bold;
+  font-style: italic;
+  color: darkgreen; /* dark green color */
+  margin: 0;
+}
+
+h2{
+  font-size: 2.2em;
+  font-weight: bold;
+  color: black;       /* makes it visible against white background */
+  text-align: center; /* centers the heading */
+  margin: 20px 0;     /* adds spacing */
+}
+
+h3{
+  display: flex;
+  align-items: center;
+  font-size: 1.0em;
+  color: black;
+  margin-bottom: 1px;
+}
+
+.projects {
+  background-color: rgb(191, 187, 187); /* same gray as navbar */
+  padding: 20px 40px;
+  width: 95%;
+  margin: 20px auto;
+  box-sizing: border-box; /* ensures padding doesn’t shrink width */
+}
+
+ul { /* styling of the ul */
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+li a { /* changes color of the home, about, etc*/
+  text-decoration: none;
+  color: rgb(84, 82, 82); 
+  font-weight: normal;
+}
+
+li a:hover { /* when you hover they're green */
+  color: darkgreen;
+}
+
+.active {
+  color: darkgreen;
+  font-weight: bold;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 15px;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+  }
+
+  .content {
+    flex-direction: column; /* stack text and images */
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .project_image {
+    justify-content: center;
+  }
+
+  .skills {
+    margin-top: 15px;
+  }
+}
